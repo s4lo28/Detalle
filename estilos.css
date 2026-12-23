@@ -1,0 +1,37 @@
+body {
+  background: #fff0f5;
+  color: #4a2c3a;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: orangered;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+input, textarea, button {
+  font-size: 16px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid orangered;
+}
+
+button {
+  background: orangered;
+  color: white;
+  cursor: pointer;
+}
+
+select {
+  font-size: 24px;
+  padding: 8px;
+}
+
+#ramo {
+  font-size: 48px;
+}
